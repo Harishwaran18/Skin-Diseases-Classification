@@ -126,9 +126,13 @@ Set `AI_BACKEND`:
 
 - **Backend:** FastAPI, SQLAlchemy 2, Pydantic v2, python-jose (JWT), passlib/bcrypt, ReportLab, Pillow, OpenCV (headless)
 - **Frontend:** React 18, Vite 5, React Router 6, Recharts
+
+
 - **DB:** SQLite (dev) / PostgreSQL (docker)
 - **ML:** numpy, Pillow; optional torch/torchvision
 
 ## License
 
 Prototype / demonstration. Not a medical device.
+
+<img width="1600" height="897" alt="WhatsApp Image 2026-09-30 at 6 18 21 PM" src="https://github.com/user-attachments/assets/a9a7c58f-df5a-4b08-858e-f615454dbedb" />
