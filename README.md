@@ -1,10 +1,10 @@
-# SkinCare AI — AI-Assisted Skin-Health Monitoring
+# SkinCare  — AI-Assisted Skin-Health Monitoring
 
 A production-style web prototype for AI-assisted skin-health monitoring, symptom
 tracking, trigger analysis, treatment adherence, trend monitoring, AI image
 screening (demo/mock model), and PDF reporting.
 
-> ⚠️ **Screening / monitoring tool only — never diagnostic.**
+>  **Screening / monitoring tool only — never diagnostic.**
 > SkinCare AI does **not** diagnose skin conditions and cannot replace a
 > qualified healthcare professional. AI results are produced by a **demo
 > model** and are illustrative only. If you are experiencing a medical
